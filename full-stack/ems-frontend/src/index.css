@@ -1,0 +1,25 @@
+/* body {
+  background-image: url('public/teamwork-discussion-meeting-brainstorming-start-P59ACVM.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+} */
+
+
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background: url('public/teamwork-discussion-meeting-brainstorming-start-P59ACVM.jpg') center/cover fixed no-repeat;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); /* black overlay with opacity */
+  z-index: -1; /* keeps it behind content */
+}
